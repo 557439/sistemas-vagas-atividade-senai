@@ -1,0 +1,5 @@
+[
+    {"titulo": "Desenvolvedor Frontend", "local": "São Paulo - SP", "descricao": "HTML, CSS, JS e Angular"},
+    {"titulo": "Analista de Dados", "local": "Rio de Janeiro - RJ", "descricao": "SQL, Python e Power BI"},
+    {"titulo": "Engenheiro de Software", "local": "Belo Horizonte - MG", "descricao": "Java, Spring Boot e APIs"}
+]
